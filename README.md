@@ -25,10 +25,6 @@ Download the latest version from the [Releases](../../releases) page.
 
 **No Python installation or additional packages required.**
 
-## 📸 Preview
-
-*Add a screenshot of the application here.*
-
 ## 📋 Supported Formats
 
 | Format | Extension |
