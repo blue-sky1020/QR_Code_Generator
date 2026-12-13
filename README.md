@@ -45,4 +45,4 @@ Download the latest version from the [Releases](../../releases) page.
 
 ## 📄 License
 
-No license specified yet.
+Apache-2.0 license
